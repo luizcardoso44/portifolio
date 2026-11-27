@@ -6,18 +6,18 @@ const portfolio = {
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
+        "nome": "Luiz Guilherme Cardoso Dos Santos",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
+        "resumo": "Apaixonado por musica e corridas.",
         "foto": "./assets/avatar-placeholder.png",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/luizcardoso44"
             },
             {
                 "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "url": "https://www.linkedin.com/in/luiz-guilherme-a62a77338/"
             }
         ]
     },
